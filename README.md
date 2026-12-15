@@ -46,9 +46,9 @@ to-do/
 
 1. Склонируйте репозиторий:
    ```bash
-   git clone <ссылка-на-репозиторий>
+   git clone https://github.com/moonshine-yep/to-do-pre
    ```
-2. Откройте файл `index.html` в браузере (двойным кликом или через расширение Live Server в VS Code).
+2. Откройте файл `index.html` в браузере.
 
 Чтобы сбросить сохранённые задачи, очистите `localStorage` для страницы в инструментах разработчика (вкладка Application → Local Storage).
 
@@ -60,10 +60,5 @@ to-do/
 
 ## Автор
 
-<!-- Укажите своё имя и ссылку на профиль, например: -->
-Имя Фамилия — [GitHub](https://github.com/your-username)
+Куликова Мария — [GitHub] https://github.com/moonshine-yep
 
-## Демо
-
-<!-- Если проект опубликован (например, на GitHub Pages), добавьте ссылку: -->
-<!-- [Открыть приложение](https://your-username.github.io/to-do/) -->
